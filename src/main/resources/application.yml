@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: blackwall
+
+  profiles:
+    active: dev
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+  flyway:
+    enabled: true
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+blackwall:
+  security:
+    jwt:
+      issuer: blackwall
+      secret: ${BLACKWALL_JWT_SECRET:5jA4+rQlfb7xEihmv3X2n2pksGd5VGWPoHnMn/OlZwv8+vDwD/uYF3XaOMpQwZTu}
+      expiration-minutes: ${BLACKWALL_JWT_EXPIRATION_MINUTES:60}

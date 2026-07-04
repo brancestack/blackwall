@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: ${BLACKWALL_DB_URL:jdbc:postgresql://localhost:5432/blackwall}
+    driver-class-name: org.postgresql.Driver
+    username: ${BLACKWALL_DB_USERNAME:blackwall}
+    password: ${BLACKWALL_DB_PASSWORD:blackwall}
+
+  jpa:
+    show-sql: false
+
+  flyway:
+    locations: classpath:db/migration

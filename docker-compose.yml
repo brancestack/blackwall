@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: blackwall-postgres
+    environment:
+      POSTGRES_DB: blackwall
+      POSTGRES_USER: blackwall
+      POSTGRES_PASSWORD: blackwall
+    ports:
+      - "5432:5432"
+    volumes:
+      - blackwall-postgres-data:/var/lib/postgresql/data
+
+volumes:
+  blackwall-postgres-data:
