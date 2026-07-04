@@ -35,3 +35,24 @@ out/
 
 ### VS Code ###
 .vscode/
+
+
+# VS Code / LSP
+.lsp/
+.clj-kondo/
+
+# Gradle
+.gradle/
+
+# Build
+build/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
